@@ -2,29 +2,37 @@ Hey, I'm Vincent Nguama 👋
 
 Also known as Vynn Arte
 
-I'm a Python developer passionate about software engineering, technology and innovation.
+Developer | Creator | Builder
 
-I enjoy understanding problems, designing solutions and building useful software.
+I'm passionate about software engineering, technology and innovation.
 
-What I'm interested in
+I enjoy understanding complex problems, designing thoughtful solutions and turning ideas into useful software.
 
-- 🐍 Python Development
-- ⚙️ Software Engineering
-- 🤖 Artificial Intelligence & Automation
+What I'm into
+
+- 🐍 Python & Software Development
+- ⚙️ Software Engineering & Architecture
 - 🗄️ Databases & Backend Systems
-- 💡 Technology & Innovation
+- 🤖 Artificial Intelligence & Automation
+- 💡 Technology, Innovation & Entrepreneurship
 
-Currently focusing on
+Currently
 
-- Writing clean, maintainable Python code.
-- Improving my problem-solving and software design skills.
-- Strengthening my knowledge of databases and Git.
-- Building practical software projects.
+- Deepening my software engineering foundations.
+- Improving my problem-solving and architectural thinking.
+- Building practical projects and experimenting with ideas.
+- Exploring opportunities to create useful digital products.
 
-My philosophy
+Beyond the code
 
-«Understand deeply. Build intelligently. Improve continuously.»
+Curiosity drives me. I enjoy exploring ideas, learning how things work and connecting technology with real-world problems.
 
-VYNN ARTE
+Philosophy
 
-Think. Build. Create.
+«Think deeply. Build intelligently. Create meaningfully.»
+
+---
+
+Vynn Arte
+
+Explore. Understand. Create.
