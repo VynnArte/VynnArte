@@ -1,16 +1,30 @@
-## Hi there 👋
+Hey, I'm Vincent Nguama 👋
 
-<!--
-**VynnArte/VynnArte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Also known as Vynn Arte
 
-Here are some ideas to get you started:
+I'm a Python developer passionate about software engineering, technology and innovation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy understanding problems, designing solutions and building useful software.
+
+What I'm interested in
+
+- 🐍 Python Development
+- ⚙️ Software Engineering
+- 🤖 Artificial Intelligence & Automation
+- 🗄️ Databases & Backend Systems
+- 💡 Technology & Innovation
+
+Currently focusing on
+
+- Writing clean, maintainable Python code.
+- Improving my problem-solving and software design skills.
+- Strengthening my knowledge of databases and Git.
+- Building practical software projects.
+
+My philosophy
+
+«Understand deeply. Build intelligently. Improve continuously.»
+
+VYNN ARTE
+
+Think. Build. Create.
